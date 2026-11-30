@@ -57,11 +57,8 @@ SistemaConsultaElectoral/
 │   └── controlador_electoral.py
 ├── vista/
 │   └── vista_electoral.py
-├── datos/
-│   └── electores.txt
-└── capturas/
-    ├── ventana_principal.png
-    └── estadisticas.png
+└── datos/
+    └── electores.txt
 ```
 
 ### Formato del archivo `electores.txt`
@@ -91,15 +88,3 @@ python main.py
 | Ariana Carrillo Azofeifa | C5D753 |
 | Michelle Hernández | C4I585 |
 | Carlos Alvarado | C30348 |
-
-## Imágenes del proyecto
-
-Se adjuntan imágenes del proyecto en funcionamiento.
-
-**Ventana principal:** consultas, formulario de registro y tabla de resultados.
-
-![Ventana principal](capturas/ventana_principal.png)
-
-**Estadísticas:** total de electores y cantidad por provincia, cantón y distrito.
-
-![Estadísticas](capturas/estadisticas.png)
